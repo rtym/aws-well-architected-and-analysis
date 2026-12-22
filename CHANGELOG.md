@@ -2,6 +2,12 @@
 
 Notable changes to this plugin. Versions track `.claude-plugin/plugin.json`.
 
+## [1.10.0] - 2026-12-22
+
+### Changed
+- Raised the minimum versions of the plugin's packages: boto3 1.45.4, botocore 1.45.3, and markdown 3.11.4. The plugin's virtualenv is rebuilt on its next run, because `requirements.txt` changed.
+- Raised the minimum versions of the test tools: moto 5.2.7, PyYAML 6.0.4, and ruff 0.17.8.
+
 ## [1.9.0] - 2026-11-22
 
 ### Fixed
